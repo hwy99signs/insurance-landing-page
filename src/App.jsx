@@ -141,6 +141,36 @@ export default function App() {
         </div>
       </div>
 
+      {/* Lead homepage card — owner review in preview only */}
+      <section aria-labelledby="should-i-file-heading" className="relative bg-slate-950 pt-8 pb-10 sm:pt-12 sm:pb-14 lg:pt-16 lg:pb-20">
+        <div className="container">
+          <div className="relative isolate w-full overflow-hidden rounded-[1.5rem] sm:rounded-[2rem] border-2 border-amber-400/70 bg-gradient-to-br from-[#0a1c38] via-[#102d55] to-[#07172d] px-5 py-9 sm:px-10 sm:py-12 lg:px-16 lg:py-16 shadow-[0_24px_75px_rgba(0,0,0,0.35)]">
+            <div aria-hidden="true" className="pointer-events-none absolute right-[-8rem] top-[-10rem] h-[22rem] w-[22rem] rounded-full bg-amber-400/10 blur-3xl" />
+            <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-amber-400" />
+            <div className="relative z-10 max-w-5xl">
+              <h2 id="should-i-file-heading" className="mb-5 max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+                SHOULD I FILE A CLAIM FOR MY HOME DAMAGE?
+              </h2>
+              <p className="mb-8 max-w-3xl text-base leading-relaxed text-slate-100 sm:text-lg lg:text-xl">
+                It's the first question every homeowner asks after damage happens. Upload photos of your damage and get a personal review and recommendation from an experienced claims examiner — before you decide. Your carrier makes the final coverage decision; we help you make the right call first.
+              </p>
+              <div className="flex flex-col items-stretch gap-3 sm:items-start">
+                <a
+                  href="https://icg-claim-companion.insurance-claims-guide-icg-ai-7a8.workers.dev/should-i-file"
+                  className="inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-amber-400 px-6 py-4 text-center text-base font-extrabold text-slate-950 transition-colors hover:bg-amber-300 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-amber-300 sm:w-auto sm:text-lg"
+                >
+                  Start With Your Photos
+                  <ArrowRight aria-hidden="true" className="h-5 w-5 shrink-0" />
+                </a>
+                <p className="max-w-md text-center text-sm font-medium leading-relaxed text-slate-200 sm:text-left">
+                  Free 7-day trial · Membership required for the review
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Hero Section */}
       <header className="hero relative overflow-hidden flex items-center min-h-[90vh] py-20">
         <div className="absolute inset-0 z-0">
