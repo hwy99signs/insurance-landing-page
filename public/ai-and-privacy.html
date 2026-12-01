@@ -4,17 +4,6 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>AI & Privacy | The Insurance Claims Guide</title>
-<meta name="description" content="How The Insurance Claims Guide uses AI: what the AI Claim Companion does with your information, what it never does, and the privacy commitments behind every answer.">
-<link rel="canonical" href="https://www.theinsuranceclaimsguide.com/ai-and-privacy.html">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:title" content="AI & Privacy | The Insurance Claims Guide">
-<meta property="og:description" content="How The Insurance Claims Guide uses AI: what the AI Claim Companion does with your information, what it never does, and the privacy commitments behind every answer.">
-<meta property="og:url" content="https://www.theinsuranceclaimsguide.com/ai-and-privacy.html">
-<meta property="og:image" content="https://www.theinsuranceclaimsguide.com/icg-logo.png">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="AI & Privacy | The Insurance Claims Guide">
-<meta name="twitter:description" content="How The Insurance Claims Guide uses AI: what the AI Claim Companion does with your information, what it never does, and the privacy commitments behind every answer.">
 <style>
     :root {
       --navy: #081b35;
@@ -230,7 +219,7 @@
   .brand-logo-wrap,.brand-logo,.fallback-logo{width:44px;height:44px;flex-basis:44px}
   .brand-copy strong{font-size:.87rem;line-height:1.13}
   .brand-copy span{font-size:.54rem;letter-spacing:.03em;line-height:1.3}
-  .lang-tab{font-size:14px;gap:6px;margin-left:0}
+  .lang-tab{font-size:12.5px;gap:6px;margin-left:0}
   .menu-button{width:42px;height:42px;flex:0 0 auto}
 }
 .pa-example{background:#fdf6e0;border:1.5px solid #d4af37;border-radius:14px;padding:18px 20px;margin:18px 0}
@@ -257,7 +246,7 @@
   .brand-logo-wrap,.brand-logo,.fallback-logo{width:80px;height:80px;flex-basis:80px}
   .brand-copy strong{font-size:1.32rem;line-height:1.1}
   .brand-copy span{font-size:.68rem;letter-spacing:.05em}
-  .lang-tab{order:2;font-size:14px;margin-left:2px}
+  .lang-tab{order:2;font-size:13.5px;margin-left:2px}
   .menu-button{order:3;margin-left:auto;width:44px;height:44px}
 }
 
@@ -293,10 +282,9 @@
 /* Logo sits clean in its frame — old 1.25x zoom removed (2026-10-12) */
 .brand-logo{transform:none}
 
-/* Anchor landings — ONE mechanism (owner report 2026-10-15: jumps landed too low with the page above showing, because html scroll-padding-top and section scroll-margin-top stacked). Sections stop just below the sticky header; heading fully visible, no previous section peeking. */
-section[id]{scroll-margin-top:154px}
-@media (max-width:1080px){ section[id]{scroll-margin-top:112px} }
-@media (max-width:720px){ section[id]{scroll-margin-top:156px} }
+/* Anchor jumps land below the statement header, never under it (2026-10-12) */
+html{scroll-padding-top:190px}
+@media (max-width:720px){ html{scroll-padding-top:178px} }
 
 /* Realignment: no page wider than the screen; breathing room at the edges (2026-10-12) */
 .page p a, .page li a, .card a, .pa-example a { overflow-wrap: anywhere; }
@@ -309,15 +297,12 @@ section[id]{scroll-margin-top:154px}
 
 .wrap a{overflow-wrap:anywhere}
 a[href^="mailto:"]{overflow-wrap:anywhere}
-
-/* QA sweep 2026-10-15: brand tagline floor - one rule, readable size */
-.brand-copy span{font-size:.875rem !important}
 </style>
 </head>
 <body>
 <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="The Insurance Claims Guide home">
+      <a class="brand" href="/" aria-label="The Insurance Claims Guide home">
         <div class="brand-logo-wrap">
           <img src="icg-logo.png" alt="The Insurance Claims Guide" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
           <div class="fallback-logo">ICG</div>
@@ -328,25 +313,25 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         </div>
       </a>
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="index.html#about">What ICG Does</a>
-        <a href="index.html#ai">AI Claim Companion</a>
-        <a href="index.html#help">Claim Help</a>
-        <a href="index.html#resources">Resources</a>
+        <a href="/#about">What ICG Does</a>
+        <a href="/#ai">AI Companion</a>
+        <a href="/#help">Claim Help</a>
+        <a href="/#resources">Resources</a>
         <a class="books-nav" href="/books/">Our Books</a>
-        <a href="index.html#human">Human Help</a>
+        <a href="/#human">Human Help</a>
       </nav>
-      <a class="header-cta" href="index.html#contact">Do You Need Help With a Claim?</a>
-      <span class="lang-tab"><a href="index.html" class="lang-active">English</a><span class="lang-sep">|</span><a href="index-es.html">Español</a></span>
+      <a class="header-cta" href="/#contact">Do You Need Help With a Claim?</a>
+      
       <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
-      <a href="index.html#about">What ICG Does</a>
-      <a href="index.html#ai">AI Claim Companion</a>
-      <a href="index.html#help">Claim Help</a>
-      <a href="index.html#resources">Resources</a>
+      <a href="/#about">What ICG Does</a>
+      <a href="/#ai">AI Companion</a>
+      <a href="/#help">Claim Help</a>
+      <a href="/#resources">Resources</a>
       <a href="/books/">Our Books</a>
-      <a href="index.html#human">Human Help</a>
-      <a href="index.html#contact">Do You Need Help With a Claim?</a>
+      <a href="/#human">Human Help</a>
+      <a href="/#contact">Do You Need Help With a Claim?</a>
     </nav>
   </header>
 
@@ -374,7 +359,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <h2>Your state's information</h2>
 <p>State-specific answers are drawn from your state's own Department of Insurance and are labeled with the source and the date the information was last verified, so you can always check the official source yourself.</p>
 <h2>Questions about your privacy</h2>
-<p>Email us at <a href="mailto:thehomeownersclaimsguide@erantpropertyservices.com?subject=ICG%20Privacy%20Question">thehomeownersclaimsguide@erantpropertyservices.com</a> and a human will answer.</p>
+<p>Email us at <a href="mailto:admin@theinsuranceclaimsguide.com?subject=ICG%20Privacy%20Question">admin@theinsuranceclaimsguide.com</a> and a human will answer.</p>
 <p><em>ICG provides educational information only and is not a public adjuster, law firm, or insurance company.</em></p>
 </div></section>
 <footer class="footer">
@@ -385,7 +370,6 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         <span>•</span>
         <a href="ai-and-privacy.html">AI & Privacy</a>
         <span>•</span>
-        <a href="know-your-rights.html">Know Your Rights</a>
         <span>•</span>
         <span>An ERANT Property Services venture — <a href="https://www.erantpropertyservices.com/">Visit ERANT Property Services</a></span>
       </div>
@@ -406,8 +390,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         menuButton.textContent = "☰";
       });
     });
-    const contactForm = document.getElementById("contactForm");
-    if (contactForm) contactForm.addEventListener("submit", function(e) {
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
       e.preventDefault();
       const name = document.getElementById("name").value.trim();
       const email = document.getElementById("email").value.trim();
@@ -415,7 +398,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
       const message = document.getElementById("message").value.trim();
       const mailSubject = "ICG Website Inquiry - " + subject;
       const mailBody = "Name: " + name + "\n" + "Email: " + email + "\n\n" + "What I need help with:\n" + subject + "\n\n" + "Details:\n" + message;
-      window.location.href = "mailto:thehomeownersclaimsguide@erantpropertyservices.com" + "?subject=" + encodeURIComponent(mailSubject) + "&body=" + encodeURIComponent(mailBody);
+      window.location.href = "mailto:admin@theinsuranceclaimsguide.com" + "?subject=" + encodeURIComponent(mailSubject) + "&body=" + encodeURIComponent(mailBody);
     });
   </script>
 </body>
