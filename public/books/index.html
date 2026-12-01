@@ -60,6 +60,7 @@
     .hero-logo-panel img{width:230px;height:230px;object-fit:contain;margin:0 auto 18px}
     .hero-logo-panel h3{color:var(--gold-light);font-size:1.4rem;margin-bottom:6px}
     .hero-logo-panel p{color:#e7edf6}
+    .hero-reel video{display:block;margin:0 auto;height:min(58vh,520px);width:auto;max-width:100%;border-radius:14px;background:var(--navy)}
 
     .book-section{padding:86px 0}
     .section-title{text-align:center;max-width:850px;margin:0 auto 48px}
@@ -70,7 +71,7 @@
     .book-card{background:white;border:1px solid #e0e6ee;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative}
     .book-art{height:390px;background:linear-gradient(145deg,#e8edf4,#fff);display:flex;align-items:center;justify-content:center;padding:24px;position:relative}
     .book-art img{height:100%;width:100%;object-fit:contain;filter:drop-shadow(0 18px 22px rgba(4,20,40,.20))}
-    .status{position:absolute;top:18px;right:18px;background:var(--navy);color:var(--gold-light);font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:8px 11px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+    .status{position:absolute;top:18px;right:18px;z-index:2;background:var(--navy);color:var(--gold-light);font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:8px 11px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
     .status.live{background:var(--gold);color:var(--navy)}
     .book-body{padding:26px;display:flex;flex-direction:column;flex:1}
     .book-body h3{color:var(--navy);font-size:1.35rem;line-height:1.2;margin-bottom:10px}
@@ -80,7 +81,7 @@
     .amazon-btn{background:var(--gold-light);color:var(--navy);padding:13px 16px;border-radius:12px;font-weight:900;text-align:center}
     .amazon-btn:hover{background:var(--gold)}
     .coming-btn{background:#eef2f7;color:#7a8493;padding:13px 16px;border-radius:12px;font-weight:900;text-align:center;cursor:default}
-    .book-video{margin-top:16px}
+    .book-video{margin-top:4px;margin-bottom:20px}
     .book-video video{width:100%;aspect-ratio:9/16;max-height:430px;object-fit:contain;background:var(--navy);border-radius:12px;display:block}
     .amazon-note{font-size:.78rem;color:#8a93a1;text-align:center}
 
@@ -179,7 +180,7 @@
 .brand-copy span{font-size:.74rem;letter-spacing:.08em}
 @media (min-width:1081px){
   .header-inner{flex-wrap:wrap;row-gap:2px;padding-top:10px}
-  .desktop-nav{order:5;flex:1 1 100%;justify-content:space-between;padding:6px 0 12px}
+  .desktop-nav{order:5;flex:1 1 100%;justify-content:flex-end;gap:22px;padding:6px 0 12px}
 }
 @media (max-width:720px){
   html{font-size:18px}
@@ -200,6 +201,15 @@ html{scroll-padding-top:190px}
 .wrap a{overflow-wrap:anywhere}
 a[href^="mailto:"]{overflow-wrap:anywhere}
 @media (max-width:400px){ .brand-copy span{white-space:normal;line-height:1.35} }
+
+/* ===== Brand statement — bigger logo + name (owner direction, 2026-10-28) ===== */
+@media (min-width:1081px){
+  .brand-logo-wrap,.brand-logo,.fallback-logo{width:94px;height:94px;flex-basis:94px}
+  .brand{gap:16px}
+  .brand-copy strong{font-size:1.52rem}
+  .brand-copy span{font-size:.86rem;letter-spacing:.09em}
+  .header-inner{min-height:120px}
+}
 </style>
 </head>
 <body>
@@ -221,7 +231,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         <a href="/#human">Human Help</a>
       </nav>
       <a class="header-cta" href="/#contact">Do You Need Help With a Claim?</a>
-      <span class="lang-tab"><a href="/" class="lang-active">English</a><span class="lang-sep">|</span><a href="/index-es.html">Español</a></span>
+      
       <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
@@ -248,9 +258,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
           </div>
         </div>
         <div class="hero-logo-panel">
-          <img src="/icg-logo.png" alt="The Insurance Claims Guide official logo" />
-          <h3>Your Roadmap to Recovery</h3>
-          <p>Be Prepared. Be Informed. Get Results.</p>
+          <div class="hero-reel"><video controls autoplay muted loop playsinline preload="metadata" src="/videos/roof-damage-claims-promo.mp4" aria-label="The Insurance Claims Guide book reel"></video></div>
         </div>
       </div>
     </section>
@@ -281,7 +289,6 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <div class="hook">What Homeowners Need to Know, Document, and Do After Roof Damage</div>
               <p>Focused help for storm damage, wear-and-tear disputes, inspections, depreciation, supplements, and roof-related coverage issues.</p>
               <div class="book-actions"><a class="amazon-btn" href="https://www.amazon.com/dp/B0GY8SBXGC/ref=tmm_pap_swatch_0" target="_blank" rel="noopener noreferrer">Buy on Amazon →</a><div class="amazon-note">Amazon opens in a new tab.</div></div>
-              <div class="book-video"><video controls preload="metadata" playsinline poster="/images/roof-damage-claims.jpg" src="/videos/roof-damage-claims-promo.mp4" aria-label="Roof Damage Claims book video"></video></div>
             </div>
           </article>
 
@@ -291,7 +298,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <h3>Water Damage Claims</h3>
               <div class="hook">What Homeowners Need to Know, Document, and Do After Water Damage</div>
               <p>Detailed explanations of sudden and accidental water losses, mitigation, dry-out, mold concerns, exclusions, and scope review.</p>
-              <div class="book-actions"><div class="coming-btn">Coming Soon</div></div>
+              <div class="book-actions"><div class="coming-btn">Coming Soon</div><div class="amazon-note" aria-hidden="true">&nbsp;</div></div>
             </div>
           </article>
 
@@ -311,7 +318,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <h3>Rental Property Claims Edition</h3>
               <div class="hook">What Rental Property Owners Need to Know to Protect, Document, and Navigate Property Claims</div>
               <p>A working guide for rental property owners: documenting building damage, handling tenant communication, tracking repairs, and understanding loss-of-rent coverage after a covered loss.</p>
-              <div class="book-actions"><div class="coming-btn">Coming Soon</div></div>
+              <div class="book-actions"><div class="coming-btn">Coming Soon</div><div class="amazon-note" aria-hidden="true">&nbsp;</div></div>
             </div>
           </article>
 
@@ -321,7 +328,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <h3>Realtors Edition</h3>
               <div class="hook">What Realtors Need to Know, Advise, and Do When Insurance Claims Impact a Property</div>
               <p>Helps real estate professionals understand the insurance claims that can affect a property during a sale — claim timelines, documentation, repairs, and the issues that can delay a closing.</p>
-              <div class="book-actions"><div class="coming-btn">Coming Soon</div></div>
+              <div class="book-actions"><div class="coming-btn">Coming Soon</div><div class="amazon-note" aria-hidden="true">&nbsp;</div></div>
             </div>
           </article>
 
@@ -331,7 +338,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <h3>New Home Buyer&#8217;s Edition</h3>
               <div class="hook">What New Home Buyers Need to Know Before They Buy, Protect, and Navigate Property Claims</div>
               <p>Insurance preparation that starts before closing: what buyers should know about coverage, inspections, and a home's claims history — and how to protect the home from day one.</p>
-              <div class="book-actions"><div class="coming-btn">Coming Soon</div></div>
+              <div class="book-actions"><div class="coming-btn">Coming Soon</div><div class="amazon-note" aria-hidden="true">&nbsp;</div></div>
             </div>
           </article>
 
@@ -341,7 +348,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <h3>Additional Living Expenses</h3>
               <div class="hook">Know what housing and extra living costs may be covered.</div>
               <p>Understand loss-of-use coverage, temporary housing, meal reimbursement, receipts, deadlines, and documentation requirements.</p>
-              <div class="book-actions"><div class="coming-btn">Coming Soon</div></div>
+              <div class="book-actions"><div class="coming-btn">Coming Soon</div><div class="amazon-note" aria-hidden="true">&nbsp;</div></div>
             </div>
           </article>
 
@@ -351,7 +358,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
               <h3>Contents &amp; Personal Property</h3>
               <div class="hook">Build a stronger inventory and avoid under-documenting your loss.</div>
               <p>How to inventory, value, document, and recover your personal belongings after a fire, water loss, theft, or other covered event.</p>
-              <div class="book-actions"><div class="coming-btn">Coming Soon</div></div>
+              <div class="book-actions"><div class="coming-btn">Coming Soon</div><div class="amazon-note" aria-hidden="true">&nbsp;</div></div>
             </div>
           </article>
         </div></div>

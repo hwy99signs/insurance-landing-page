@@ -333,7 +333,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
         <a href="/#human">Human Help</a>
       </nav>
       <a class="header-cta" href="/#contact">Do You Need Help With a Claim?</a>
-      <span class="lang-tab"><a href="/" class="lang-active">English</a><span class="lang-sep">|</span><a href="index-es.html">Español</a></span>
+      
       <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
@@ -474,7 +474,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
       const message = document.getElementById("message").value.trim();
       const mailSubject = "ICG Website Inquiry - " + subject;
       const mailBody = "Name: " + name + "\n" + "Email: " + email + "\n\n" + "What I need help with:\n" + subject + "\n\n" + "Details:\n" + message;
-      window.location.href = "mailto:thehomeownersclaimsguide@erantpropertyservices.com" + "?subject=" + encodeURIComponent(mailSubject) + "&body=" + encodeURIComponent(mailBody);
+      window.location.href = "mailto:support@theinsuranceclaimsguide.com" + "?subject=" + encodeURIComponent(mailSubject) + "&body=" + encodeURIComponent(mailBody);
     });
   </script>
 </body>
